@@ -1,0 +1,6 @@
+{
+  "versionCode": 7,
+  "versionName": "1.76",
+  "apkUrl": "https://ghproxy.com/https://github.com/36565gdgdfgdfgdf/OBD_-/releases/download/v1.76/OBD_-v1.76.apk",
+  "updateLog": "本次更新V1.76版本内容：新增了 ESP32 温度传感器双路的获取功能，优化代码和优化了体验等。"
+}
