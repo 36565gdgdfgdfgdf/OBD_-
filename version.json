@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.77",
-  "apkUrl": "https://shturl.cc//https://github.com/36565gdgdfgdfgdf/OBD_-/releases/download/v1.77/app-release.apk",
-  "updateLog": "本次更新增加了esp32双路温度传感器模块，优化了其他体验。"
+  "versionCode": 9,
+  "versionName": "1.80",
+  "apkUrl": "https://shturl.cc//https://github.com/36565gdgdfgdfgdf/OBD_-/releases/download/v1.80/app-release.apk",
+  "updateLog": "本次更新增加了esp32双路温度传感器模块，可以自定义车内车外温度的设置，以及CPU风扇转的阈值，优化了其他体验。"
 }
